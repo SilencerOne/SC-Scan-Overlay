@@ -1,4 +1,4 @@
-# SC Scan Overlay — Star Citizen Pilot & RSI Profile HUD
+# SC Scan Overlay: Star Citizen Pilot & RSI Profile HUD
 
 ![Star Citizen](https://img.shields.io/badge/Star%20Citizen-Live%204.x%20%2F%205.0-00d2ff?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%26%20Linux-informational?style=flat-square)
@@ -6,25 +6,25 @@
 ![Easy Anti-Cheat](https://img.shields.io/badge/Easy%20Anti--Cheat-100%25%20External-brightgreen?style=flat-square)
 [![Latest Release](https://img.shields.io/github/v/release/SilencerOne/SC-Scan-Overlay?style=flat-square)](https://github.com/SilencerOne/SC-Scan-Overlay/releases)
 
-**SC Scan Overlay** is a sleek, external, click-through HUD overlay for **Star Citizen** (Windows & Linux). Keep your eyes on the verse — target a ship and instantly see the pilot's public **Roberts Space Industries (RSI) Citizen Profile** right over your cockpit without ever alt-tabbing out of the action.
+**SC Scan Overlay** is a lightweight desktop HUD for **Star Citizen** on Windows and Linux. Target or ping a ship in the verse and see the pilot's public **Roberts Space Industries (RSI) Citizen Profile** right on your screen without alt tabbing out of the cockpit.
 
-## Instant Pilot Intel — Zero Alt-Tabbing
+## Pilot Intel in Seconds
 
-Just lock or ping a target in **Star Citizen** (Borderless Windowed mode) and press your scan button. Within moments, a clean Obsidian-Glass pilot card fades onto your HUD showing:
+Lock a target in **Star Citizen** (Borderless Windowed mode) and press your scan key. A subtle dark glass pilot card fades onto your HUD with the essentials:
 
 - **Pilot Name & Citizen Record `#`**
 - **Enlisted Date**
 - **Main Organization (`Name (SID)`)**
 - **Nation & Languages**
 
-## Highlights
+## What Makes It Nice to Fly With
 
-- **Sleek Obsidian-Glass HUD:** Click-through when locked so it never steals mouse focus, featuring smooth fade and auto-fit animations, configurable auto-hide, quick corner presets, and an optional **Compact Mini-Mode**.
-- **Smart Auto-Alignment:** Automatically detects and aligns to your ship's HUD and cockpit MFDs (supporting both 16:9 and ultrawide 21:9 screens as well as left, center, or right MFD layouts) — zero tedious setup.
-- **Smart Friend / Foe Prioritization:** Automatically prioritizes white neutral and red hostile targets over green party members (only scanning a party member if no other ship is in view) so wingmen never steal your scan.
-- **Built for Flight Sticks & Setups:** Works seamlessly with keyboard, mouse, and **HOTAS / HOSAS / dual-stick** setups (including high-button flight sticks), plus an instant inline **Manual Handle Lookup (`F10`)** and one-key pause/resume (`F9`).
-- **Session History:** Keeps a clean list of pilots you scanned during your session so you can quickly replay a card, copy a handle, or open their full RSI profile in one click.
-- **100% External & EAC-Friendly:** Runs completely outside Star Citizen as a desktop overlay — no game hooks, no injection, and no modified game files.
+- **Stays Out of Your Way:** Transparent when locked so it never steals your mouse, with smooth fade animations, automatic hiding, corner presets, and an optional compact mini mode.
+- **Finds Your Cockpit Layout Automatically:** Aligns itself to your ship HUD and MFDs on both 16:9 and ultrawide 21:9 screens, whether your scan MFD sits on the left, center, or right.
+- **Ignores Your Wingmen First:** Prefers white neutral and red hostile targets over green party members, so squadmates flying next to you will not hijack your scan unless they are the only ship in view.
+- **Ready for Any Stick Setup:** Works with keyboard, mouse, and HOTAS or HOSAS flight sticks (even dual sticks with 128+ buttons). Includes quick manual handle search (`F10`) and instant pause (`F9`).
+- **Session History:** Keeps a clean log of pilots you scanned during your session so you can bring back any card, copy a handle, or open their RSI profile with one click.
+- **100% External & EAC Safe:** Runs purely as a desktop overlay with no game hooks, no injection, and no modified game files.
 
 ## Download
 
@@ -35,12 +35,12 @@ Just lock or ping a target in **Star Citizen** (Borderless Windowed mode) and pr
 
 ## Quick Start
 
-1. **Download:** Grab `sc-scan-overlay.exe` (Windows) or `sc-scan-overlay` (Linux) above.
-2. **Launch:** Set **Star Citizen** to **Borderless Windowed** mode and start SC Scan Overlay.
-3. **Fly & Scan:** Open **Settings** from the system tray icon to customize your scan key or flight stick button — then simply fly and scan:
-   - **`F8`** — Trigger scan (or bind your stick/ping key)
-   - **`F9`** — Pause / resume scanning
-   - **`F10`** — Open inline manual handle search
+1. **Download** `sc-scan-overlay.exe` (Windows) or `sc-scan-overlay` (Linux) from the table above.
+2. **Set Star Citizen** to **Borderless Windowed** mode and launch SC Scan Overlay.
+3. **Open Settings** from the system tray icon to bind your scan key or flight stick button, then fly and scan:
+   - **`F8`**: Trigger scan (or bind your stick / ping button)
+   - **`F9`**: Pause or resume scanning
+   - **`F10`**: Open quick manual handle search
 
 ## Linux Notes (X11 & Wayland)
 
@@ -49,21 +49,21 @@ chmod +x sc-scan-overlay
 ./sc-scan-overlay --settings
 ```
 
-- **X11:** Screen capture works out of the box.
-- **Wayland Screen Capture:** Make sure your desktop's screenshot utility is installed:
+- **X11:** Screen capture works right away.
+- **Wayland Screen Capture:** Make sure your desktop's screenshot tool is installed:
   - **Hyprland / Sway:** `grim`
   - **KDE Plasma:** `spectacle`
   - **GNOME:** `gnome-screenshot` *(or XDG Desktop Portal)*
-  - *(Example for Arch Linux: `sudo pacman -S --needed libglvnd fontconfig libxkbcommon wayland xcb-util-cursor grim xdg-desktop-portal`)*
+  - *(Arch Linux example: `sudo pacman -S --needed libglvnd fontconfig libxkbcommon wayland xcb-util-cursor grim xdg-desktop-portal`)*
 - **Hotkeys on Linux:**
   - **HOTAS / HOSAS / Joysticks** work out of the box.
-  - **Keyboard Hotkeys on Wayland:** Either add your user to the `input` group (`sudo usermod -aG input $USER` and re-login) or bind a desktop shortcut to `./sc-scan-overlay --trigger-scan` and `./sc-scan-overlay --toggle-ocr`.
+  - **Keyboard Hotkeys on Wayland:** Add your user to the `input` group (`sudo usermod -aG input $USER` and log back in), or bind a desktop shortcut to `./sc-scan-overlay --trigger-scan` and `./sc-scan-overlay --toggle-ocr`.
 
 ## License (Freeware)
 
-**SC Scan Overlay** is **Freeware** — completely free to download and use for personal Star Citizen gameplay.
+**SC Scan Overlay** is **Freeware**, completely free to download and use for your personal Star Citizen sessions.
 
-Closed Source — All Rights Reserved. Commercial use, redistribution without permission, or reverse engineering is not permitted.
+Closed Source, All Rights Reserved. Commercial use, redistribution without permission, or reverse engineering is not permitted.
 
 ---
 
