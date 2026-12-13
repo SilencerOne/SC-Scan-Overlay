@@ -49,15 +49,11 @@ chmod +x sc-scan-overlay
 ./sc-scan-overlay --settings
 ```
 
-- **X11:** Screen capture works right away.
-- **Wayland Screen Capture:** Make sure your desktop's screenshot tool is installed:
-  - **Hyprland / Sway:** `grim`
-  - **KDE Plasma:** `spectacle`
-  - **GNOME:** `gnome-screenshot` *(or XDG Desktop Portal)*
-  - *(Arch Linux example: `sudo pacman -S --needed libglvnd fontconfig libxkbcommon wayland xcb-util-cursor grim xdg-desktop-portal`)*
+- **X11:** Works right away.
+- **Wayland Screen Capture:** Make sure your desktop's screenshot tool is installed (`grim` on Hyprland/Sway, `spectacle` on KDE Plasma, `gnome-screenshot` on GNOME, or XDG Desktop Portal) along with standard Qt/Wayland system libraries if using a minimal install.
 - **Hotkeys on Linux:**
   - **HOTAS / HOSAS / Joysticks** work out of the box.
-  - **Keyboard Hotkeys on Wayland:** Add your user to the `input` group (`sudo usermod -aG input $USER` and log back in), or bind a desktop shortcut to `./sc-scan-overlay --trigger-scan` and `./sc-scan-overlay --toggle-ocr`.
+  - **Keyboard Hotkeys on Wayland:** Bind a desktop shortcut directly to `./sc-scan-overlay --trigger-scan` and `./sc-scan-overlay --toggle-ocr` (no extra permissions needed), or add your user to the `input` group (`sudo usermod -aG input $USER` and log back in).
 
 ## License (Freeware)
 
