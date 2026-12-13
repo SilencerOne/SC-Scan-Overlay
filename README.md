@@ -26,14 +26,38 @@ Just lock or ping a target in **Star Citizen** (Borderless Windowed mode) and pr
 - **Session History:** Keeps a clean list of pilots you scanned during your session so you can quickly replay a card, copy a handle, or open their full RSI profile in one click.
 - **100% External & EAC-Friendly:** Runs completely outside Star Citizen as a desktop overlay — no game hooks, no injection, and no modified game files.
 
+## Download
+
+| Platform | Direct Latest Download | All Versions |
+| :--- | :--- | :--- |
+| **Windows** | [sc-scan-overlay.exe](https://github.com/SilencerOne/SC-Scan-Overlay/releases/latest/download/sc-scan-overlay.exe) | [All Releases](https://github.com/SilencerOne/SC-Scan-Overlay/releases) |
+| **Linux (X11 & Wayland)** | [sc-scan-overlay](https://github.com/SilencerOne/SC-Scan-Overlay/releases/latest/download/sc-scan-overlay) | [All Releases](https://github.com/SilencerOne/SC-Scan-Overlay/releases) |
+
 ## Quick Start
 
-1. **Download:** Grab `sc-scan-overlay.exe` (Windows) or `sc-scan-overlay` (Linux) from the [Releases page](https://github.com/SilencerOne/SC-Scan-Overlay/releases).
+1. **Download:** Grab `sc-scan-overlay.exe` (Windows) or `sc-scan-overlay` (Linux) above.
 2. **Launch:** Set **Star Citizen** to **Borderless Windowed** mode and start SC Scan Overlay.
 3. **Fly & Scan:** Open **Settings** from the system tray icon to customize your scan key or flight stick button — then simply fly and scan:
    - **`F8`** — Trigger scan (or bind your stick/ping key)
    - **`F9`** — Pause / resume scanning
    - **`F10`** — Open inline manual handle search
+
+## Linux Notes (X11 & Wayland)
+
+```bash
+chmod +x sc-scan-overlay
+./sc-scan-overlay --settings
+```
+
+- **X11:** Screen capture works out of the box.
+- **Wayland Screen Capture:** Make sure your desktop's screenshot utility is installed:
+  - **Hyprland / Sway:** `grim`
+  - **KDE Plasma:** `spectacle`
+  - **GNOME:** `gnome-screenshot` *(or XDG Desktop Portal)*
+  - *(Example for Arch Linux: `sudo pacman -S --needed libglvnd fontconfig libxkbcommon wayland xcb-util-cursor grim xdg-desktop-portal`)*
+- **Hotkeys on Linux:**
+  - **HOTAS / HOSAS / Joysticks** work out of the box.
+  - **Keyboard Hotkeys on Wayland:** Either add your user to the `input` group (`sudo usermod -aG input $USER` and re-login) or bind a desktop shortcut to `./sc-scan-overlay --trigger-scan` and `./sc-scan-overlay --toggle-ocr`.
 
 ## License (Freeware)
 
