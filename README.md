@@ -26,6 +26,12 @@ Lock a target in **Star Citizen** (Borderless Windowed mode) and press your scan
 - **Session History:** Keeps a clean log of pilots you scanned during your session so you can bring back any card, copy a handle, or open their RSI profile with one click.
 - **100% External & EAC Safe:** Runs purely as a desktop overlay with no game hooks, no injection, and no modified game files.
 
+## Privacy & Local Processing
+
+- **100% Local Processing:** Screen capture and name recognition happen entirely on your own PC. Screenshots, scan history, and your settings never leave your machine.
+- **Only Uses Official RSI Sources:** During gameplay, the app only reads the public **Roberts Space Industries (`robertsspaceindustries.com`)** citizen profile page (and optionally CIG's own local Star Citizen telemetry API in the future once available).
+- **No External Dependencies & No Phone Home:** No third party servers, no accounts, no analytics, and no tracking. On launch, it only runs a quiet read only check on GitHub Releases to see if a newer version is out, without sending any user or gameplay data.
+
 ## Download
 
 | Platform | Direct Latest Download | All Versions |
