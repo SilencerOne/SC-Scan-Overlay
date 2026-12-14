@@ -55,6 +55,14 @@ chmod +x sc-scan-overlay
   - **HOTAS / HOSAS / Joysticks** work out of the box.
   - **Keyboard Hotkeys on Wayland:** Bind a desktop shortcut directly to `./sc-scan-overlay --trigger-scan` and `./sc-scan-overlay --toggle-ocr` (no extra permissions needed), or add your user to the `input` group (`sudo usermod -aG input $USER` and log back in).
 
+## Future Plans
+
+We are already looking ahead to what is coming next for Star Citizen and plan to expand SC Scan Overlay as soon as the new game interfaces arrive (depending on what CIG exposes in the final API):
+
+- **Star Citizen Telemetry Support:** Deeper cockpit integration once Star Citizen's local telemetry API launches, opening the door to faster target recognition, automatic HUD layout switching whenever you change ships, and smarter flight context without lifting a finger.
+- **Position Beacon Mode:** Bookmark custom locations in deep space and get clean directional guidance right inside your overlay so you can effortlessly return to wrecks, mining spots, ambush points, or fleet rendezvous coordinates.
+- **Distance & ETA Overlay:** Live remaining distance and estimated time to beacon based on current speed, with an optional "close enough" notification. For Mantis pilots.
+
 ## License (Freeware)
 
 **SC Scan Overlay** is **Freeware**, completely free to download and use for your personal Star Citizen sessions.
